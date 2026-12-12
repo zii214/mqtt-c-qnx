@@ -1,0 +1,20 @@
+From: zuno (port to QNX 8.0)
+Subject: [PATCH] PAL: include <sys/socket.h> in the UNIX branch
+
+mqtt_pal_sendall/mqtt_pal_recvall call send()/recv(), but the UNIX
+branch of mqtt_pal.h only included <arpa/inet.h>. On glibc the socket
+declarations arrive transitively; on QNX 8.0 (qcc 12.2) they do not,
+so qcc warns "implicit declaration of function 'send'/'recv'".
+Including <sys/socket.h> is the POSIX-correct declaration and is a
+no-op on Linux/macOS.
+
+--- a/include/mqtt_pal.h
++++ b/include/mqtt_pal.h
+@@ -121,6 +121,7 @@
+     #include <limits.h>
+     #include <string.h>
+     #include <stdarg.h>
+     #include <time.h>
++    #include <sys/socket.h>
+     #include <arpa/inet.h>
+     #include <pthread.h>

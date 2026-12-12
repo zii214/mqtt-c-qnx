@@ -1,0 +1,13 @@
+[ 11%] Building C object CMakeFiles/mqttc.dir/src/mqtt_pal.c.o
+[ 22%] Building C object CMakeFiles/mqttc.dir/src/mqtt.c.o
+[ 33%] Linking C static library libmqttc.a
+[ 33%] Built target mqttc
+[ 44%] Building C object CMakeFiles/simple_publisher.dir/examples/simple_publisher.c.o
+[ 55%] Linking C executable simple_publisher
+[ 55%] Built target simple_publisher
+[ 66%] Building C object CMakeFiles/simple_subscriber.dir/examples/simple_subscriber.c.o
+[ 77%] Linking C executable simple_subscriber
+[ 77%] Built target simple_subscriber
+[ 88%] Building C object CMakeFiles/reconnect_subscriber.dir/examples/reconnect_subscriber.c.o
+[100%] Linking C executable reconnect_subscriber
+[100%] Built target reconnect_subscriber
